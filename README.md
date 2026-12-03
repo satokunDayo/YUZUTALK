@@ -36,7 +36,8 @@ Windows実行版ZIPのダウンロードリンクは、アップロード後に�
 
 ### 起動手順
 
-1. Windows実行版ZIPをダウンロードし、フォルダ全体を解凍します。GitHubの「Code → Download ZIP」は実装閲覧用のソースです。
+1.GitHub Releases から Windows 実行版 ZIP をダウンロードし、フォルダ全体を解凍します。 
+※ GitHub の「Code → Download ZIP」で取得できるものは実装閲覧用のソースコードです。
 2. [Qwenモデルの配布ページ](https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/tree/main)で、**`Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf`（Q4_K_M、約2.5GB）**をダウンロードします。
 3. 取得したファイルを、解凍先の `LocalAI/llm/models/` に配置します。`models` フォルダがなければ作成してください。
 
