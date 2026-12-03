@@ -46,3 +46,8 @@
 /licenses/*
 !/licenses/llama.cpp-LICENSE.txt
 !/licenses/Qwen-APACHE-2.0.txt
+
+# README screenshot
+!/docs/images/
+/docs/images/*
+!/docs/images/screenshot.png
