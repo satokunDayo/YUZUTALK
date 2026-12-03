@@ -1,5 +1,3 @@
-
-
 # YUZU-TALK — ユズ先輩のありがたい推薦
 
 好きなアーティストを入力すると、ロック好きの先輩「佐伯ユズ」が次に聴くべきアーティストを紹介するUnity製の音楽推薦プロトタイプです。
@@ -24,7 +22,40 @@ https://youtu.be/RRWbaWmAXLg
 
 **大学の機械学習授業の最終課題（Final Project）として制作した、教育・学習目的の非商用作品です。**
 MusicBrainz由来の750組でAutoEncoderを新規学習・評価し、EncoderをONNX形式でUnityへ組み込んでいます。
-動画・評価グラフ・実行版のリンクは、準備と確認ができたものから追加します。
+Windows実行版ZIPのダウンロードリンクは、アップロード後に追加します。
+
+## ダウンロード・実行方法（Windows版）
+
+配布するWindows実行版ZIPには、アプリ本体、学習済みAutoEncoder・音楽カタログ、llama.cpp Vulkan版ランタイムを同梱します。**Qwenのモデルファイル（GGUF）は含めていないため、別途ダウンロードが必要です。**
+
+### 動作環境
+
+- Windows 64bit
+- Vulkan対応GPUを使用する構成です。
+- Unity EditorやPythonのインストールは不要です。
+
+### 起動手順
+
+1. Windows実行版ZIPをダウンロードし、フォルダ全体を解凍します。GitHubの「Code → Download ZIP」は実装閲覧用のソースです。
+2. [Qwenモデルの配布ページ](https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/tree/main)で、**`Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf`（Q4_K_M、約2.5GB）**をダウンロードします。
+3. 取得したファイルを、解凍先の `LocalAI/llm/models/` に配置します。`models` フォルダがなければ作成してください。
+
+```text
+YUZUTALK/
+├─ YUZUTALK.exe
+├─ YUZUTALK_Data/
+├─ UnityPlayer.dll
+└─ LocalAI/
+   ├─ llm/
+   │  ├─ models/
+   │  │  └─ Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf  ← ここへ配置
+   │  └─ runtime-vulkan/  ← ZIPに同梱
+   └─ persona/           ← ZIPに同梱
+```
+
+4. `YUZUTALK.exe` を起動し、モデルの読み込みと準備が完了するまで待ちます。llama.cppサーバーはアプリが自動起動します。
+
+ZIP内のほかのファイルやDLLも、そのまま残してください。初回起動・返答の速度は動作環境によって変わります。
 
 ## 目的
 
