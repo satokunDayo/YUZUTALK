@@ -1,0 +1,61 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="Chat.uss" />
+    <ui:VisualElement name="app" class="chat-root">
+        <ui:VisualElement class="toolbar pixel-panel">
+            <ui:Label name="app-title" class="app-title" />
+            <ui:VisualElement class="toolbar-actions">
+                <ui:Button name="reset-chat" class="toolbar-button pixel-panel">
+                    <ui:Label text="チャットリセット" />
+                </ui:Button>
+                <ui:Button name="reset-memory" class="toolbar-button pixel-panel">
+                    <ui:Label text="メモリリセット" name="Label" emoji-fallback-support="false" />
+                </ui:Button>
+                <ui:Button name="end-chat" class="toolbar-button end-button pixel-panel">
+                    <ui:Label text="終了" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="conversation pixel-panel">
+            <ui:VisualElement class="character-panel">
+                <ui:VisualElement class="character-card">
+                    <ui:VisualElement class="portrait-frame">
+                        <ui:Image name="portrait" class="portrait" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="name-frame" class="character-name pixel-panel">
+                        <ui:Label name="character-name" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:ScrollView name="chat-log" mode="Vertical" vertical-scroller-visibility="Always" horizontal-scroller-visibility="Hidden" class="chat-log" />
+        </ui:VisualElement>
+        <ui:VisualElement name="choice-row" class="choice-row">
+            <ui:Button name="choice-like" class="choice-button pixel-panel"><ui:Label text="好き" /></ui:Button>
+            <ui:Button name="choice-dislike" class="choice-button pixel-panel"><ui:Label text="好みじゃない" /></ui:Button>
+            <ui:Button name="choice-unknown" class="choice-button pixel-panel"><ui:Label text="知らない" /></ui:Button>
+            <ui:Button name="choice-add" class="choice-button last-choice pixel-panel"><ui:Label text="追加する" /></ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement class="composer">
+            <ui:VisualElement name="input-frame" class="input-frame pixel-panel">
+                <ui:TextField name="message-input" multiline="false" max-length="25" tooltip="好きなアーティストを一組入力してください。" class="message-input" />
+            </ui:VisualElement>
+            <ui:Button name="send" class="send-button pixel-panel">
+                <ui:Label text="送信" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement class="footer">
+            <ui:Label name="status-text" text="■ 準備中…" class="status" />
+            <ui:Label name="memory-status" text="メモリ: OFF ｜ 会話履歴: なし" />
+        </ui:VisualElement>
+        <ui:VisualElement name="reset-dialog" class="modal-overlay hidden">
+            <ui:VisualElement class="confirm-dialog pixel-panel">
+                <ui:Label text="メモリをリセットする？" class="dialog-title" />
+                <ui:Label text="過去の会話とユーザーに関する記憶を消去し、初期状態へ戻します。" class="dialog-text" />
+                <ui:Label text="ペルソナと学習済みモデルは保持します。" class="dialog-text" />
+                <ui:VisualElement class="dialog-buttons">
+                    <ui:Button name="cancel-reset" text="キャンセル" class="dialog-button" />
+                    <ui:Button name="confirm-reset" text="消去して初期状態に戻す" class="dialog-button primary" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

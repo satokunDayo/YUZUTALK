@@ -1,0 +1,55 @@
+{
+  "best_epoch": 4221,
+  "epochs_completed": 6000,
+  "selection_metric": "f1",
+  "selection_score": 0.5179679681957435,
+  "initial_validation_loss": 0.6930267837021377,
+  "training_seconds": 390.10566799907247,
+  "results": {
+    "train": {
+      "artists": 525,
+      "autoencoder": {
+        "precision_at_5": 0.6845714285714285,
+        "recall_at_5": 0.8625560853712114,
+        "f1_at_5": 0.6762284107982963,
+        "loss": 0.007085851871923649
+      },
+      "frequent_tags": {
+        "precision_at_5": 0.2617142857142858,
+        "recall_at_5": 0.3610232779980679,
+        "f1_at_5": 0.2600813256602173
+      }
+    },
+    "validation": {
+      "artists": 112,
+      "autoencoder": {
+        "precision_at_5": 0.4946428571428572,
+        "recall_at_5": 0.7276458908155335,
+        "f1_at_5": 0.5179679681957435,
+        "loss": 0.046497926607236756
+      },
+      "frequent_tags": {
+        "precision_at_5": 0.23928571428571432,
+        "recall_at_5": 0.3475229383711527,
+        "f1_at_5": 0.24818683690504786
+      }
+    },
+    "test": {
+      "artists": 113,
+      "autoencoder": {
+        "precision_at_5": 0.48672566371681425,
+        "recall_at_5": 0.7565611870921606,
+        "f1_at_5": 0.5243847636604972,
+        "loss": 0.03178500285190818
+      },
+      "frequent_tags": {
+        "precision_at_5": 0.22123893805309738,
+        "recall_at_5": 0.38200845368986963,
+        "f1_at_5": 0.24657330456119464
+      }
+    }
+  },
+  "scope": "Observed-tag reconstruction/retrieval; not recommendation satisfaction.",
+  "f1_definition": "Mean of per-artist 2*TP/(5 + number_of_observed_positive_tags).",
+  "test_evaluated": true
+}
