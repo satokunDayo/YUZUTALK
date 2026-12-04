@@ -16,7 +16,7 @@
 
 ## デモ動画
 
-https://youtu.be/RRWbaWmAXLg
+[https://youtu.be/RRWbaWmAXLg](https://youtu.be/5DDgjnfnb3A)
 
 実際の推薦フローやユズとの会話の様子はこちらから確認できます。
 
