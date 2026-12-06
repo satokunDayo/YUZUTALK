@@ -180,6 +180,22 @@ Qwenは事前学習済みモデルを使用しており、Qwen自体の再学習
 [Qwen](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507)、[量子化版](https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF)、
 [llama.cpp](https://github.com/ggml-org/llama.cpp)などは、それぞれの利用条件に従います。
 
+### ライセンスについて
+
+本プロジェクトの学習データには、MusicBrainz のメタデータを利用しています。
+
+本作品は非商用の学生ポートフォリオとして制作しており、機械学習モデルでの利用についてライセンス管理者へ直接問い合わせを行い、非商用利用の範囲で問題ない旨の回答を得ています。
+
+また、Creative Commons による AI 学習データ利用ガイドラインを参考にし、本プロジェクトの学習済みモデルおよび生成結果についても NonCommercial-ShareAlike の考え方に従って取り扱っています。
+
+### License Note
+
+The training data is based on MusicBrainz metadata.
+
+For this non-commercial student portfolio project, license compatibility was confirmed through direct inquiry to the license administrators. The project follows Creative Commons guidance regarding AI training and treats the model and outputs under NonCommercial-ShareAlike terms.
+
+
+
 ## プロジェクト名について
 
 本プロジェクト名「YUZU-TALK」は、案内役キャラクター「佐伯ユズ」と、
