@@ -28,7 +28,7 @@ https://youtu.be/5DDgjnfnb3A
 
 実際の推薦フローやユズとの会話の様子はこちらから確認できます。
 
-**大学の機械学習授業の最終課題（Final Project）として制作した、教育・学習目的の非商用作品です。**
+##  **大学の機械学習授業の最終課題（Final Project）として制作した、教育・学習目的の非商用作品です。**
 MusicBrainz由来の750組でAutoEncoderを新規学習・評価し、EncoderをONNX形式でUnityへ組み込んでいます。
 Windows実行版ZIPのダウンロードリンクは、アップロード後に追加します。
 
