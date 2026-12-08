@@ -116,6 +116,11 @@ MusicBrainz APIへのアクセスは毎秒1リクエスト以下とし、実装�
 ![タグ復元の具体例](docs/model-evaluation/examples.png)
 評価するのは観測ジャンルの復元性能であり、推薦への満足度やLLMの会話品質とは区別します。
 
+### 評価レポート
+
+- [採用モデルの学習レポート](docs/model-evaluation/report.md)
+- [AutoEncoderとPCAの比較レポート](docs/model-evaluation/YUZUTALK_AE_vs_CPA_Report.pdf)
+
 ## アプリの実装
 
 - 入力したアーティスト名と別名をカタログへ照合する。
