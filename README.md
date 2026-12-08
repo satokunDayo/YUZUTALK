@@ -114,7 +114,7 @@ MusicBrainz APIへのアクセスは毎秒1リクエスト以下とし、実装�
 詳細は以下のレポートを参照してください。
 
 - [採用モデルのレポート](docs/model-evaluation/report.md)
-- [AutoEncoderとPCAの比較レポート](docs/model-evaluation/YUZUTALK_AE_vs_CPA_Report.pdf)
+- [AutoEncoderとPCAの比較レポート](docs/model-evaluation/YUZUTALK_AE_vs_PCA_Report.pdf)
 
 ## アプリの実装
 
