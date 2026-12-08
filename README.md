@@ -99,7 +99,7 @@ MusicBrainz APIへのアクセスは毎秒1リクエスト以下とし、実装�
 - 損失関数は`BCEWithLogitsLoss`。訓練・検証・テストを分離し、検証指標で重みを選んでからテストを評価します。
 - EncoderをONNXへ書き出し、カタログと組み合わせてUnityから利用します。
 
-採用モデルは32次元・学習率0.0006です。750組を訓練525・検証112・テスト113に分割し、訓練部分から208タグの語彙を作成しました。
+採用モデルは32次元・学習率0.0006です。750組を訓練525・検証112・テスト113に分割し、訓練部分から208タグの語彙を作成しました。https://github.com/satokunDayo/YUZUTALK/blob/main/README.md
 
 | 評価対象                     | Precision@5 | Recall@5 |   F1@5 |
 | ---------------------------- | ----------: | -------: | -----: |
@@ -107,18 +107,13 @@ MusicBrainz APIへのアクセスは毎秒1リクエスト以下とし、実装�
 | テスト：頻出タグベースライン |      0.2212 |   0.3820 | 0.2466 |
 | テスト：AutoEncoder          |      0.4867 |   0.7566 | 0.5244 |
 
-比較実験の64次元・学習率0.001は検証F1@5が0.5118でした。この一回の比較では32次元版を採用しました。
+比較実験の64次元・学習率0.001は検証F1@5が0.5118でした。
+この一回の比較では32次元版を採用しました。
 学習率と次元数を同時に変えているため、それぞれの効果を分離した比較ではありません。
-詳細は[採用モデルのレポート](docs/model-evaluation/report.md)を参照してください。
 
-![テストのタグ復元指標](docs/model-evaluation/comparison.png)
-![学習曲線](docs/model-evaluation/loss.png)
-![タグ復元の具体例](docs/model-evaluation/examples.png)
-評価するのは観測ジャンルの復元性能であり、推薦への満足度やLLMの会話品質とは区別します。
+詳細は以下のレポートを参照してください。
 
-### 評価レポート
-
-- [採用モデルの学習レポート](docs/model-evaluation/report.md)
+- [採用モデルのレポート](docs/model-evaluation/report.md)
 - [AutoEncoderとPCAの比較レポート](docs/model-evaluation/YUZUTALK_AE_vs_CPA_Report.pdf)
 
 ## アプリの実装
