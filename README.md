@@ -111,15 +111,13 @@ MusicBrainz APIへのアクセスは毎秒1リクエスト以下とし、実装�
 この一回の比較では32次元版を採用しました。
 学習率と次元数を同時に変えているため、それぞれの効果を分離した比較ではありません。
 
-![テストのタグ復元指標]
-![学習曲線]
-![タグ復元の具体例]
+![テストのタグ復元指標](docs/model-evaluation/comparison.png)
+![学習曲線](docs/model-evaluation/loss.png)
+![タグ復元の具体例](docs/model-evaluation/examples.png)
 
 評価するのは観測ジャンルの復元性能であり、推薦への満足度やLLMの会話品質とは区別します。
 
 ### 評価レポート
-
-詳細は以下のレポートを参照してください。
 
 - [採用モデルのレポート](docs/model-evaluation/report.md)
 - [AutoEncoderとPCAの比較レポート](docs/model-evaluation/YUZUTALK_AE_vs_PCA_Report.pdf)
